@@ -22,7 +22,7 @@ Tenho trabalhado principalmente com:
 *  **GCP e AWS**
 *  **Inteligência Artificial**
 
-Ainda estou aprendendo bastante coisa — e provavelmente vou continuar aprendendo por muito tempo. 😄
+Ainda estou aprendendo bastante coisa — e provavelmente vou continuar aprendendo por muito tempo. 
 
 A ideia deste espaço é justamente registrar essa evolução e colocar em prática o que venho estudando.
 
