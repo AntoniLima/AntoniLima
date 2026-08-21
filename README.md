@@ -8,19 +8,19 @@ Gosto de entender um problema primeiro e depois pensar em como os dados e a tecn
 
 ---
 
-## 🧑‍💻 O que você vai encontrar por aqui
+##  O que você vai encontrar por aqui
 
 Este GitHub é onde venho colocando parte dos projetos que desenvolvo durante meus estudos e também alguns projetos pessoais.
 
 Tenho trabalhado principalmente com:
 
-* 🐍 **Python**
-* 🗄️ **SQL**
-* 📊 **Data Analytics e Power BI**
-* 🤖 **Machine Learning**
-* 🏗️ **Engenharia de Dados**
-* ☁️ **GCP e AWS**
-* 🧠 **Inteligência Artificial**
+*  **Python**
+*  **SQL**
+*  **Data Analytics e Power BI**
+*  **Machine Learning**
+*  **Engenharia de Dados**
+*  **GCP e AWS**
+*  **Inteligência Artificial**
 
 Ainda estou aprendendo bastante coisa — e provavelmente vou continuar aprendendo por muito tempo. 😄
 
@@ -30,7 +30,7 @@ A ideia deste espaço é justamente registrar essa evolução e colocar em prát
 
 ## 🚀 Alguns projetos
 
-### 🏗️ Pipeline de Dados Empresariais
+###  Pipeline de Dados Empresariais
 
 Um projeto de Engenharia de Dados para trabalhar com dados empresariais provenientes de fontes públicas.
 
@@ -40,7 +40,7 @@ A ideia é passar por diferentes etapas do processo de dados: **ingestão, trata
 
 ---
 
-### 🌎 Geo Analytics Engine
+###  Geo Analytics Engine
 
 Projeto voltado para trabalhar com dados geográficos.
 
@@ -52,7 +52,7 @@ Foi um projeto interessante para colocar em prática conceitos de **tratamento d
 
 ---
 
-### 🤖 FIAP AI Scientist — Fase 02
+###  FIAP AI Scientist — Fase 02
 
 Projeto desenvolvido durante minha formação em AI Scientist.
 
@@ -62,7 +62,7 @@ O objetivo é aplicar Machine Learning a dados relacionados à **alfabetização
 
 ---
 
-### 🧠 Outros projetos
+###  Outros projetos
 
 Também mantenho aqui outros projetos desenvolvidos durante minha formação em **Machine Learning, Data Science e Engenharia de Dados**.
 
@@ -70,7 +70,7 @@ Alguns são mais experimentais, outros fazem parte das atividades acadêmicas. P
 
 ---
 
-## 📚 O que estou estudando atualmente
+##  O que estou estudando atualmente
 
 Atualmente estou aprofundando meus conhecimentos em:
 
@@ -87,7 +87,7 @@ Estou sempre tentando transformar esses estudos em algum projeto prático, porqu
 
 ---
 
-## 🎓 Formação
+##  Formação
 
 **Pós-graduação em Machine Learning Engineering — FIAP**
 
@@ -98,7 +98,7 @@ Estou sempre tentando transformar esses estudos em algum projeto prático, porqu
 
 ---
 
-## 💡 Um pouco sobre minha trajetória
+##  Um pouco sobre minha trajetória
 
 Se eu tivesse que resumir minha evolução profissional, seria mais ou menos assim:
 
@@ -108,7 +108,7 @@ E provavelmente essa linha ainda vai continuar crescendo. 🚀
 
 ---
 
-## 📫 Onde me encontrar
+##  Onde me encontrar
 
 **LinkedIn:**
 [Antonio Lima](https://www.linkedin.com/in/antoniolimadev/)
