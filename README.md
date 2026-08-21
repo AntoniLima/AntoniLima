@@ -8,7 +8,7 @@ Gosto de entender um problema primeiro e depois pensar em como os dados e a tecn
 
 ---
 
-## Alguns projetos
+## 🚀 Alguns projetos
 
 Aqui estão alguns dos projetos que venho desenvolvendo durante meus estudos e também por iniciativa própria.
 
@@ -58,19 +58,19 @@ Projeto desenvolvido em formato de desafio, colocando em prática etapas de um p
 
 ## Tecnologias com as quais venho trabalhando
 
--  **Python**
--  **SQL**
--  **Data Analytics e Power BI**
--  **Machine Learning**
--  **Engenharia de Dados**
--  **GCP e AWS**
--  **Inteligência Artificial**
+- 🐍 **Python**
+- 🗄️ **SQL**
+- 📊 **Data Analytics e Power BI**
+- 🤖 **Machine Learning**
+- 🏗️ **Engenharia de Dados**
+- ☁️ **GCP e AWS**
+- 🧠 **Inteligência Artificial**
 
 Além dessas, tenho experiência com ferramentas e tecnologias que fazem parte da minha trajetória profissional, como **Excel/VBA, Access, QlikView, SAS e Salesforce**.
 
 ---
 
-##  O que estou estudando atualmente
+## 📚 O que estou estudando atualmente
 
 Atualmente estou aprofundando meus conhecimentos em:
 
@@ -89,7 +89,7 @@ A ideia deste espaço é justamente registrar essa evolução e colocar em prát
 
 ---
 
-##  Formação
+## 🎓 Formação
 
 **Pós-graduação em Machine Learning Engineering — FIAP**
 
